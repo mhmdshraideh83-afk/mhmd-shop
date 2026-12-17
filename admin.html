@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f8f7f4" />
+  <title>إدارة المتجر | MHMD SHOP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body{min-height:100vh}.admin-page-header{height:78px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.admin-page-header>a:last-child{font-size:13px;color:var(--muted)}.admin-shell{max-width:850px;margin:55px auto;padding:0 22px}.admin-card{background:#fff;padding:clamp(22px,5vw,42px);border:1px solid var(--line)}.admin-head h1{font-size:35px;margin:0;font-weight:600}.admin-head>p:last-child{color:var(--muted);font-size:13px}.admin-form{display:grid;gap:14px}.admin-form label{display:grid;gap:7px;font-size:12px;color:#66645d}.admin-form input,.admin-form select{height:44px;background:var(--paper);border:1px solid #ddd9d0;padding:0 12px;outline:none}.admin-form input:focus,.admin-form select:focus{border-color:#9a8668}.auth-form .button{justify-content:center}.auth-buttons{display:grid;grid-template-columns:1fr 1fr;gap:10px}.auth-signup{background:#e9e4da;color:var(--ink)}.auth-signup:hover{background:#ded8cd}.admin-status{min-height:22px;color:#746b5c;font-size:12px;margin:0}.admin-dashboard[hidden],.auth-panel[hidden]{display:none}.dashboard-top{display:flex;align-items:center;justify-content:space-between;gap:15px}.dashboard-top h2{font-size:25px;margin:0 0 18px}.dashboard-top button{background:none;border:0;text-decoration:underline;cursor:pointer}.inventory-title{font-size:15px;margin-top:32px;border-top:1px solid var(--line);padding-top:20px}.inventory-title span{color:#999}.inventory{display:grid;gap:8px}.inventory-item{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid var(--line);font-size:13px}.inventory-item small{display:block;color:var(--muted);margin-top:4px}.inventory-actions{display:flex;gap:8px}.inventory-actions button{border:1px solid var(--line);background:transparent;padding:7px 10px;cursor:pointer;font-size:11px}.admin-feedback{font-size:12px;color:#71644f;min-height:20px}.cancel-edit{justify-self:center;border:0;background:none;text-decoration:underline;cursor:pointer}.admin-footer{text-align:center;color:#999;font-size:11px;padding:30px}.admin-signout{background:none;border:0;text-decoration:underline;cursor:pointer;color:var(--muted);font:inherit;font-size:12px}
+  </style>
+</head>
+<body>
+  <header class="admin-page-header"><a class="brand" href="index.html">MHMD <b>SHOP</b></a><a href="index.html">← العودة للمتجر</a></header>
+  <main class="admin-shell">
+    <section class="admin-card auth-panel" id="auth-panel">
+      <div class="admin-head"><p class="eyebrow">MHMD SHOP / دخول آمن</p><h1>لوحة إدارة المتجر</h1><p>سجّل الدخول ببريد الإدارة. اختر كلمة مرورك عند إنشاء الحساب.</p></div>
+      <form id="auth-form" class="admin-form auth-form">
+        <label>البريد الإلكتروني<input name="email" type="email" value="mhmdshraideh83@gmail.com" autocomplete="username" required /></label>
+        <label>كلمة المرور<input name="password" type="password" minlength="8" autocomplete="current-password" required /></label>
+        <div class="auth-buttons"><button class="button dark" type="submit" data-mode="login">دخول</button><button class="button auth-signup" type="submit" data-mode="signup">إنشاء حساب</button></div>
+        <p id="auth-feedback" class="admin-feedback" aria-live="polite"></p>
+      </form>
+    </section>
+    <section class="admin-card admin-dashboard" id="admin-dashboard" hidden>
+      <div class="dashboard-top"><div class="admin-head"><p class="eyebrow">MHMD SHOP / لوحة المتجر</p><h2>إدارة المنتجات</h2></div><button id="signout" class="admin-signout">تسجيل الخروج</button></div>
+      <form id="product-form" class="admin-form"><input type="hidden" name="id"/><label>اسم المنتج<input name="name" required placeholder="مثال: جاكيت يومي"/></label><div class="form-row"><label>السعر (د.أ)<input name="price" type="number" min="0" step="0.01" required placeholder="29.00"/></label><label>التصنيف<select name="category"><option value="outerwear">جاكيتات</option><option value="sets">أطقم</option><option value="tops">قطع علوية</option></select></label></div><label>رابط صورة (اختياري)<input name="image" type="url" placeholder="https://…"/></label><label>وصف قصير<input name="description" placeholder="تفاصيل بسيطة عن القطعة"/></label><button class="button dark" type="submit">حفظ المنتج</button><button id="cancel-edit" type="button" class="cancel-edit" hidden>إلغاء التعديل</button><p id="product-feedback" class="admin-feedback" aria-live="polite"></p></form>
+      <h3 class="inventory-title">المنتجات الحالية <span id="inventory-count"></span></h3><div id="inventory" class="inventory"></div>
+    </section>
+  </main>
+  <footer class="admin-footer">© 2026 MHMD SHOP</footer>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
+
