@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f8f7f4" />
+  <title>MHMD SHOP | أسلوبك يبدأ هنا</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Tajawal:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="announce">توصيل سريع لجميع أنحاء الأردن <span>✦</span> تسوق تشكيلتنا الجديدة</div>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="MHMD SHOP الصفحة الرئيسية">MHMD <b>SHOP</b></a>
+    <nav class="nav" aria-label="التنقل الرئيسي"><a href="#new">وصل حديثاً</a><a href="#categories">التصنيفات</a><a href="#track">تتبع طلبك</a></nav>
+    <div class="header-actions"><a class="phone" href="tel:0787296626" dir="ltr">0787296626</a><button class="bag" aria-label="سلة التسوق">السلة <span id="cart-count">0</span></button><button class="menu-toggle" aria-label="فتح القائمة">☰</button></div>
+  </header>
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy"><p class="eyebrow">تشكيلة الموسم الجديد · 2026</p><h1>بساطة تليق<br />بكل يوم.</h1><p class="hero-text">قطع مختارة بعناية تجمع بين الراحة والأناقة، لتكون إطلالتك على طريقتك.</p><a class="button dark" href="#new">اكتشف التشكيلة <span>←</span></a><div class="hero-note"><i></i> أسلوب يدوم، كل يوم</div></div>
+      <div class="hero-art" aria-label="تصميم فني مستوحى من أزياء الموسم"><div class="sun"></div><div class="arch"></div><div class="model"><div class="head"></div><div class="body"></div><div class="leg left"></div><div class="leg right"></div></div><div class="art-label">FORM<br/><b>01 / 26</b></div><div class="art-caption">THE EVERYDAY EDIT</div></div>
+      <div class="hero-index">01 <span></span> 03</div>
+    </section>
+    <section class="benefits"><div><span>01</span><p><b>اختيارات مدروسة</b><small>جودة تلاحظها من أول لمسة</small></p></div><div><span>02</span><p><b>توصيل سريع</b><small>طلبك يوصل لباب بيتك</small></p></div><div><span>03</span><p><b>دفع آمن</b><small>طرق دفع مريحة وموثوقة</small></p></div></section>
+    <section class="section categories" id="categories"><div class="section-heading"><div><p class="eyebrow">تسوق حسب ذوقك</p><h2>كل قطعة إلها حكاية.</h2></div><a href="#new" class="text-link">كل التصنيفات ←</a></div><div class="category-grid"><a href="#new" class="category c-one"><span>01 / طبقات الموسم</span><b>الجاكيتات</b><i>↙</i></a><a href="#new" class="category c-two"><span>02 / أساسيات يومية</span><b>القطع العلوية</b><i>↙</i></a><a href="#new" class="category c-three"><span>03 / راحة وأناقة</span><b>الأطقم</b><i>↙</i></a></div></section>
+    <section class="section products" id="new"><div class="section-heading"><div><p class="eyebrow">اختياراتنا لهذا الأسبوع</p><h2>وصل حديثاً</h2></div><div class="filters" role="group" aria-label="تصفية المنتجات"><button class="filter active" data-filter="all">الكل</button><button class="filter" data-filter="outerwear">جاكيتات</button><button class="filter" data-filter="sets">أطقم</button><button class="filter" data-filter="tops">قطع علوية</button></div></div><div class="product-grid" id="product-grid"></div></section>
+    <section class="track" id="track"><div><p class="eyebrow">طلبت من MHMD SHOP؟</p><h2>خليك عارف وين وصل.</h2><p>أدخل معلومات طلبك لمتابعة حالة التوصيل.</p></div><form id="track-form"><label>رقم الطلب<input name="order" placeholder="مثال: 10245" required /></label><label>رقم الهاتف<input name="phone" inputmode="tel" placeholder="07XXXXXXXX" required /></label><button class="button dark" type="submit">تتبع الطلب <span>←</span></button><p class="form-message" id="track-message" aria-live="polite"></p></form></section>
+  </main>
+  <footer class="footer"><div class="footer-top"><a class="brand" href="#home">MHMD <b>SHOP</b></a><p>أساسيات مختارة. أسلوبك الخاص.</p><a class="footer-phone" href="tel:0787296626" dir="ltr">0787296626</a></div><div class="footer-bottom"><span>© 2026 MHMD SHOP — جميع الحقوق محفوظة</span><a href="admin.html" id="admin-link">إدارة المتجر</a><span>صُنع بعناية في الأردن</span></div></footer>
+  <dialog id="admin-dialog"><form method="dialog" class="admin-close"><button aria-label="إغلاق">×</button></form><section id="login-panel"><div class="admin-head"><p class="eyebrow">MHMD SHOP / دخول آمن</p><h2>لوحة إدارة المتجر</h2><p>سجّل الدخول ببريد الإدارة. إذا ما عندك حساب بعد، أنشئه هنا. اختر كلمة مرورك بنفسك.</p></div><form id="auth-form" class="admin-form"><label>البريد الإلكتروني<input name="email" type="email" value="mhmdshraideh83@gmail.com" autocomplete="username" required /></label><label>كلمة المرور<input name="password" type="password" minlength="8" autocomplete="current-password" required /></label><div class="form-row"><button class="button dark" type="submit" data-auth="login">دخول</button><button class="button auth-signup" type="submit" data-auth="signup">إنشاء حساب</button></div><p class="form-message" id="auth-message" aria-live="polite"></p></form></section><section id="admin-panel" hidden><div class="admin-head"><p class="eyebrow">MHMD SHOP / لوحة المتجر</p><h2>إدارة المنتجات</h2><p>المنتجات تُحفظ في قاعدة بيانات المتجر.</p><button type="button" id="logout-button" class="cancel-edit">تسجيل الخروج</button></div><form id="product-form" class="admin-form"><input type="hidden" name="id"/><label>اسم المنتج<input name="name" required placeholder="مثال: جاكيت يومي"/></label><div class="form-row"><label>السعر (د.أ)<input name="price" type="number" min="0" step="0.01" required placeholder="29.00"/></label><label>التصنيف<select name="category"><option value="outerwear">جاكيتات</option><option value="sets">أطقم</option><option value="tops">قطع علوية</option></select></label></div><label>رابط صورة (اختياري)<input name="image" type="url" placeholder="https://…"/></label><label>وصف قصير<input name="description" placeholder="تفاصيل بسيطة عن القطعة"/></label><button class="button dark" type="submit">حفظ المنتج</button><button type="button" id="cancel-edit" class="cancel-edit" hidden>إلغاء التعديل</button></form><h3 class="inventory-title">المنتجات الحالية <span id="inventory-count"></span></h3><div id="inventory" class="inventory"></div></section></dialog>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js"></script>
+</body>
+</html>
+
