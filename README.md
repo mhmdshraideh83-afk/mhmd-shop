@@ -6,11 +6,10 @@ Arabic, RTL storefront prototype backed by Supabase.
 
 1. Serve this folder from a web server (GitHub Pages works) or open `index.html` while online.
 2. Open **إدارة المتجر** in the footer, or go directly to `admin.html`.
-3. Enter `mhmdshraideh83@gmail.com` and choose a password of at least 8 characters, then select **إنشاء حساب**.
-4. Confirm the email if Supabase asks for verification, then return and sign in.
-5. Add, edit, and delete products. The catalog is stored in the existing Supabase project; database row-level security limits writes to the authorized admin email.
+3. Sign in with `mhmdshraideh83@gmail.com`. Use **نسيت كلمة المرور؟** if you need a reset link, then choose a private password on the reset form.
+4. Add, edit, and delete products. Choose an image from the device or open the camera; images are uploaded to the existing Supabase Storage bucket.
 
-Passwords are entered directly into Supabase Auth and are not stored in this repository. The browser uses only the Supabase publishable key; no service-role key is included.
+Passwords are entered directly into Supabase Auth and are not stored in this repository. The browser uses only the Supabase publishable key; no service-role key is included. The admin account is restricted by existing Supabase row-level security to the authorized email.
 
 ## Notes
 
